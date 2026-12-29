@@ -88,6 +88,16 @@ fun ProfilScreen(
     onOpenPengaturan: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
+    var nameDraft by remember(userProfile.userName) { mutableStateOf(userProfile.userName) }
+    var nameSavedNotice by remember { mutableStateOf(false) }
+
+    LaunchedEffect(nameSavedNotice) {
+        if (nameSavedNotice) {
+            kotlinx.coroutines.delay(2500L)
+            nameSavedNotice = false
+        }
+    }
+
     Box(
         modifier = modifier
             .fillMaxSize()
