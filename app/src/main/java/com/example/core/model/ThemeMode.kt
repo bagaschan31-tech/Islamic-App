@@ -7,7 +7,7 @@ enum class ThemeMode(val storageValue: String) {
 
     companion object {
         fun fromStorage(value: String?): ThemeMode =
-            entries.firstOrNull { it.storageValue == value } ?: SYSTEM
+            entries.firstOrNull { it.storageValue == value } ?: LIGHT
     }
 }
 
@@ -81,7 +81,7 @@ data class SavedCustomThemeSlot(
 
 data class ThemeStudioConfig(
     val activePreset: ThemePresetId = ThemePresetId.SAGE_GREEN,
-    val themeMode: ThemeMode = ThemeMode.SYSTEM,
+    val themeMode: ThemeMode = ThemeMode.LIGHT,
     val customPrimaryHex: String? = null,
     val customBackgroundHex: String? = null,
     val useCustomColors: Boolean = false,
