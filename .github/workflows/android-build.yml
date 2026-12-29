@@ -35,7 +35,7 @@ jobs:
         run: yes | sdkmanager --licenses
 
       - name: Install Android platform
-        run: sdkmanager "platform-tools" "platforms;android-37"
+        run: sdkmanager "platform-tools" "platforms;android-36"
 
       - name: Create temporary debug keystore
         run: |
