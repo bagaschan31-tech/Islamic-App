@@ -121,7 +121,7 @@ class UserPreferencesRepository(private val context: Context) {
 
     suspend fun resetThemeStudioToDefaults() {
         context.userPrefsDataStore.edit { prefs ->
-            prefs[Keys.THEME_MODE] = ThemeMode.SYSTEM.storageValue
+            prefs[Keys.THEME_MODE] = ThemeMode.LIGHT.storageValue
             prefs[Keys.THEME_PRESET_ID] = ThemePresetId.SAGE_GREEN.storageValue
             prefs[Keys.THEME_USE_CUSTOM_COLORS] = false
             prefs[Keys.THEME_REDUCE_MOTION] = false
