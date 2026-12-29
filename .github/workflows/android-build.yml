@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   build:
-    name: Build Debug APK
+    name: Build Islamic App APK
     runs-on: ubuntu-latest
     env:
       ANDROID_HOME: /usr/local/lib/android/sdk
@@ -54,11 +54,14 @@ jobs:
           chmod +x ./gradlew
           ./gradlew :app:assembleDebug --no-daemon --stacktrace
 
+      - name: Rename APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk "app/build/outputs/apk/debug/Islamic App.apk"
+
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Islamic-App-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: Islamic-App
+          path: app/build/outputs/apk/debug/Islamic App.apk
           if-no-files-found: error
           retention-days: 14
 
