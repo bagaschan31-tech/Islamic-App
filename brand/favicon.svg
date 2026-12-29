@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="favGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#789B87" />
+      <stop offset="100%" stop-color="#285B48" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" ry="15" fill="url(#favGrad)" />
+  <path d="M 15 42 L 15 28 C 15 24 18 21 22 21 C 23 16 29 15 32 11 C 35 15 41 16 42 21 C 46 21 49 24 49 28 L 49 42"
+        fill="none" stroke="#F7F5F0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 33.5 18.5 C 28.5 18.5 24.8 22.2 24.8 26.8 C 24.8 31.2 28.5 34.5 33.2 34.2 C 30.2 33 28.5 30 28.5 26.5 C 28.5 23 30.5 20 33.5 18.5 Z"
+        fill="#F7F5F0" />
+  <path d="M 35.5 21 L 36.4 23.2 L 38.6 24 L 36.4 24.8 L 35.5 27 L 34.6 24.8 L 32.4 24 L 34.6 23.2 Z"
+        fill="#D6B978" />
+  <path d="M 31.5 37.8 C 28 35.5 22.6 35 18.8 35.8 L 16.5 43 C 21 42.2 27 43 31.5 45.5 Z"
+        fill="#F7F5F0" />
+  <path d="M 32.5 37.8 C 36 35.5 41.4 35 45.2 35.8 L 47.5 43 C 43 42.2 37 43 32.5 45.5 Z"
+        fill="#EAE4D3" />
+  <path d="M 18 44 L 32 47.5 L 46 44 L 32 49.2 Z" fill="#D6B978" />
+  <path d="M 28.5 46.5 L 19 52 L 23 52 L 32 47.5 L 41 52 L 45 52 L 35.5 46.5 Z" fill="#D6B978" />
+</svg>

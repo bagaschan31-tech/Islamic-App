@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Only databases and DataStore preferences are included; cached audio in filesDir/quran_audio/ is excluded automatically -->
+    <include domain="database" path="." />
+    <include domain="file" path="datastore/" />
+</full-backup-content>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#789B87" />
+      <stop offset="52%" stop-color="#285B48" />
+      <stop offset="100%" stop-color="#1E4637" />
+    </linearGradient>
+    <linearGradient id="ivoryGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5F0" />
+      <stop offset="100%" stop-color="#EAE4D3" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5CB8F" />
+      <stop offset="100%" stop-color="#C8A660" />
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#789B87" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#F7F5F0" stop-opacity="0.14" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Liquid Glass squircle emblem badge -->
+  <rect x="24" y="24" width="464" height="464" rx="112" ry="112" fill="url(#bgGrad)" />
+  <rect x="28" y="28" width="456" height="456" rx="108" ry="108" fill="none" stroke="#F7F5F0" stroke-opacity="0.35" stroke-width="4" />
+
+  <!-- Subtle bottom geometric hills -->
+  <path d="M 24 384 Q 152 332 288 398 T 488 368 L 488 410 Q 488 488 376 488 L 136 488 Q 24 488 24 410 Z" fill="url(#waveGrad)" />
+
+  <!-- Scalloped Mihrab Arch -->
+  <path d="M 122 334 L 122 224 C 122 192 146 168 176 166 C 186 130 230 118 256 88 C 282 118 326 130 336 166 C 366 168 390 192 390 224 L 390 334"
+        fill="none" stroke="url(#ivoryGrad)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Crescent Moon -->
+  <path d="M 268 148 C 228 148 198 178 198 214 C 198 250 228 276 266 274 C 242 264 228 240 228 212 C 228 184 244 160 268 148 Z"
+        fill="url(#ivoryGrad)" />
+
+  <!-- Four-Pointed Star -->
+  <path d="M 282 168 L 288 186 L 306 192 L 288 198 L 282 216 L 276 198 L 258 192 L 276 186 Z"
+        fill="#D6B978" />
+
+  <!-- Open Qur'an Left & Right Pages -->
+  <path d="M 253 302 C 226 284 182 280 152 286 L 134 344 C 170 338 218 344 253 364 Z"
+        fill="url(#ivoryGrad)" />
+  <path d="M 259 302 C 286 284 330 280 360 286 L 378 344 C 342 338 294 344 259 364 Z"
+        fill="#EFEAD8" />
+
+  <!-- Rehal Stand (Crossed Book Cradle) -->
+  <path d="M 142 300 L 122 352 L 256 382 L 390 352 L 370 300 L 364 344 L 256 368 L 148 344 Z"
+        fill="url(#goldGrad)" />
+  <path d="M 228 372 L 154 414 L 182 414 L 256 380 L 330 414 L 358 414 L 284 372 Z"
+        fill="url(#goldGrad)" />
+</svg>

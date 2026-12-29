@@ -1,0 +1,274 @@
+<resources>
+    <string name="app_name">Islamic App</string>
+    <string name="app_tagline">Your Daily Companion in Faith</string>
+    <string name="app_phase_badge">Versi 1.2.0 • Siap Rilis</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_quran">Al-Qur\'an</string>
+    <string name="nav_hadis">Hadis</string>
+    <string name="nav_ibadah">Ibadah</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_loading">Menyiapkan ruang ibadahmu…</string>
+
+    <!-- Greetings & Status -->
+    <string name="greeting_morning">Assalamu\'alaikum, Selamat Pagi</string>
+    <string name="greeting_afternoon">Assalamu\'alaikum, Selamat Siang</string>
+    <string name="greeting_evening">Assalamu\'alaikum, Selamat Sore</string>
+    <string name="greeting_night">Assalamu\'alaikum, Selamat Malam</string>
+    <string name="status_online">Terhubung</string>
+    <string name="status_offline">Mode Offline</string>
+
+    <!-- Beranda (Dashboard) -->
+    <string name="dashboard_hero_badge">Offline-First Aktif</string>
+    <string name="dashboard_hero_title">Ruang Tenang Harianmu</string>
+    <string name="dashboard_hero_subtitle">Al-Qur\'an, Hadis, Tasbih, Doa, Jadwal Salat, Kompas Kiblat, serta penyimpanan offline siap menemani ibadah harianmu.</string>
+    <string name="dashboard_quick_access_title">Akses Cepat</string>
+    <string name="quick_quran_title">Al-Qur\'an</string>
+    <string name="quick_quran_subtitle">114 Surah</string>
+    <string name="quick_hadis_title">Hadis</string>
+    <string name="quick_hadis_subtitle">Kitab Sahih</string>
+    <string name="quick_tasbih_title">Tasbih</string>
+    <string name="quick_tasbih_subtitle">Dzikir Digital</string>
+    <string name="quick_kiblat_title">Kiblat</string>
+    <string name="quick_kiblat_subtitle">Arah Kompas</string>
+
+    <string name="dashboard_prayer_title">Jadwal Salat &amp; Hitung Mundur</string>
+    <string name="dashboard_prayer_desc">Jadwal Subuh hingga Isya, hitung mundur waktu salat berikutnya, dan penyesuaian lokasi akurat akan diaktifkan pada Fase 5.</string>
+    <string name="dashboard_quran_title">Ayat Pilihan &amp; Progress Bacaan</string>
+    <string name="dashboard_quran_desc">Teks Al-Qur\'an tepercaya, terjemahan Bahasa Indonesia, murottal, dan pelacakan target bacaan akan hadir pada Fase 2.</string>
+    <string name="dashboard_hadis_doa_title">Hadis Harian &amp; Doa Pilihan</string>
+    <string name="dashboard_hadis_doa_desc">Integrasi Hadith API (fawazahmed0) hadir di Fase 3 dan koleksi Doa Harian hadir di Fase 4.</string>
+
+    <string name="badge_phase_2">Segera • Fase 2</string>
+    <string name="badge_phase_3">Segera • Fase 3</string>
+    <string name="badge_phase_4">Segera • Fase 4</string>
+    <string name="badge_phase_5">Segera • Fase 5</string>
+    <string name="badge_phase_3_4">Segera • Fase 3 &amp; 4</string>
+    <string name="badge_active">Aktif</string>
+
+    <!-- Quran Tab -->
+    <string name="quran_header_title">Al-Qur\'an Al-Karim</string>
+    <string name="quran_header_subtitle">Modul bacaan, terjemahan Bahasa Indonesia, dan audio murottal</string>
+    <string name="quran_empty_title">Modul Al-Qur\'an Siap Dibangun di Fase 2</string>
+    <string name="quran_empty_desc">Untuk menjaga keakuratan teks suci dan terjemahan, tidak ada ayat buatan atau data tiruan di Fase 1. Pada Fase 2, modul ini akan memuat 114 surah dari sumber tepercaya.</string>
+    <string name="quran_roadmap_1">Daftar 114 surah dengan nama Arab, transliterasi, dan jumlah ayat</string>
+    <string name="quran_roadmap_2">Pemutar audio murottal (play, pause, next, previous) &amp; pilihan qari</string>
+    <string name="quran_roadmap_3">Pengaturan ukuran huruf Arab &amp; terjemahan, bookmark, serta riwayat bacaan</string>
+
+    <!-- Hadis Tab -->
+    <string name="hadis_header_title">Koleksi Hadis</string>
+    <string name="hadis_header_subtitle">Terintegrasi dengan fawazahmed0/hadith-api pada Fase 3</string>
+    <string name="hadis_empty_title">Integrasi Hadith API Hadir di Fase 3</string>
+    <string name="hadis_empty_desc">Kami tidak pernah mengarang teks hadis, perawi, atau derajat kesahihan. Seluruh data hadis akan diambil langsung dari Hadith API terverifikasi pada Fase 3.</string>
+    <string name="hadis_roadmap_1">Daftar kitab hadis terstruktur dan pencarian hadis</string>
+    <string name="hadis_roadmap_2">Teks Arab, nomor hadis, informasi perawi &amp; derajat jika tersedia</string>
+    <string name="hadis_roadmap_3">Hadis harian, bookmark lokal, dan fitur bagikan hadis</string>
+
+    <!-- Ibadah Tab -->
+    <string name="ibadah_header_title">Ruang Ibadah</string>
+    <string name="ibadah_header_subtitle">Pendamping ibadah harian yang terstruktur dan akurat</string>
+    <string name="ibadah_tasbih_title">Tasbih Digital</string>
+    <string name="ibadah_tasbih_desc">Penghitung dzikir, target dzikir, pilihan bacaan, getaran haptik, dan simpan progres lokal. (Fase 4)</string>
+    <string name="ibadah_doa_title">Doa Harian</string>
+    <string name="ibadah_doa_desc">9 kategori doa harian lengkap dengan teks Arab, transliterasi, dan terjemahan tepercaya. (Fase 4)</string>
+    <string name="ibadah_jadwal_title">Jadwal Salat</string>
+    <string name="ibadah_jadwal_desc">Waktu Subuh, Zuhur, Asar, Magrib, Isya dengan hitung mundur dan metode perhitungan. (Fase 5)</string>
+    <string name="ibadah_kiblat_title">Arah Kiblat</string>
+    <string name="ibadah_kiblat_desc">Kompas digital berbasis sensor perangkat dengan panduan kalibrasi. (Fase 5)</string>
+
+    <!-- Profil Tab -->
+    <string name="profil_header_title">Profil &amp; Preferensi</string>
+    <string name="profil_header_subtitle">Personalisasi tampilan dan informasi aplikasi</string>
+    <string name="profil_theme_title">Mode Tampilan</string>
+    <string name="profil_theme_subtitle">Pilih tema warna Liquid Glass yang paling nyaman di matamu</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_light_desc">Warm Ivory &amp; pastel lembut untuk siang hari</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="theme_dark_desc">Charcoal teduh rendah silau untuk malam hari</string>
+    <string name="theme_system">Follow System</string>
+    <string name="theme_system_desc">Menyesuaikan tema perangkat secara otomatis</string>
+
+    <string name="profil_palette_title">Palet Liquid Glass</string>
+    <string name="profil_roadmap_title">Tahapan Pembangunan</string>
+    <string name="profil_about_title">Tentang Islamic App</string>
+    <string name="profil_about_desc">Islamic App dibangun dengan pendekatan bertahap untuk memastikan akurasi data keislaman, ketenangan visual, dan performa optimal di Android.</string>
+    <string name="profil_version">Versi 1.2.0 • Smart Prayer, Backup &amp; Release</string>
+    <string name="profil_future_note">Seluruh data bacaan, bookmark, dzikir, ibadah harian, hafalan, lokasi, dan preferensi tersimpan permanen secara lokal serta dapat dicadangkan ke berkas JSON tervalidasi.</string>
+
+    <string name="phase_1_label">Fase 1 — Foundation &amp; UI</string>
+    <string name="phase_2_label">Fase 2 — Al-Qur\'an</string>
+    <string name="phase_3_label">Fase 3 — Hadis</string>
+    <string name="phase_4_label">Fase 4 — Ibadah (Tasbih &amp; Doa)</string>
+    <string name="phase_5_label">Fase 5 — Jadwal Salat &amp; Kiblat</string>
+    <string name="phase_6_label">Fase 6 — Offline &amp; Personalisasi</string>
+    <string name="phase_7_label">Fase 7 — Finalisasi Android</string>
+    <string name="phase_8_label">Fase 8 — Liquid Glass Redesign &amp; Theme Studio</string>
+    <string name="phase_9_label">Fase 9 — Daily Worship Tracker</string>
+    <string name="phase_10_label">Fase 10 — Quran Experience Pro</string>
+    <string name="phase_11_label">Fase 11 — Smart Prayer, Kalender Islam &amp; Backup</string>
+
+    <!-- Fase 2: Al-Qur'an Module -->
+    <string name="quran_search_surah_hint">Cari nama surah atau nomor (1–114)…</string>
+    <string name="quran_search_ayah_hint">Cari kata di terjemahan atau tulis 2:255…</string>
+    <string name="quran_tab_surah">Daftar Surah</string>
+    <string name="quran_tab_search_ayah">Cari Ayat</string>
+    <string name="quran_tab_bookmarks">Bookmark</string>
+    <string name="quran_filter_all">Semua (114)</string>
+    <string name="quran_filter_makkiyah">Makkiyah</string>
+    <string name="quran_filter_madaniyah">Madaniyah</string>
+    <string name="quran_last_read_label">Terakhir Dibaca</string>
+    <string name="quran_continue_reading">Lanjutkan Membaca</string>
+    <string name="quran_verses_suffix">%1$d Ayat</string>
+    <string name="quran_surah_subtitle">%1$s • %2$d Ayat • %3$s</string>
+    <string name="quran_loading_surahs">Memuat daftar 114 surah…</string>
+    <string name="quran_loading_verses">Memuat ayat-ayat Al-Qur\'an…</string>
+    <string name="quran_retry">Coba Lagi</string>
+    <string name="quran_error_network">Gagal memuat data Al-Qur\'an. Periksa koneksi internet Anda lalu coba lagi.</string>
+    <string name="quran_search_empty_title">Hasil Tidak Ditemukan</string>
+    <string name="quran_search_empty_desc">Coba kata kunci lain atau ketik format surah:ayat seperti 2:255.</string>
+    <string name="quran_search_prompt_title">Cari Ayat Al-Qur\'an</string>
+    <string name="quran_search_prompt_desc">Masukkan kata kunci terjemahan Bahasa Indonesia (min. 3 huruf) atau format surah:ayat.</string>
+    <string name="quran_bookmarks_empty_title">Belum Ada Ayat Tersimpan</string>
+    <string name="quran_bookmarks_empty_desc">Ketuk ikon bookmark pada ayat saat membaca untuk menyimpannya di sini.</string>
+    <string name="quran_source_attribution">Sumber: Quran.com API v4 &amp; Al-Quran Cloud (Kemenag RI / Uthmani)</string>
+    <string name="quran_bismillah_text">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</string>
+    <string name="quran_bismillah_translation">Dengan nama Allah Yang Maha Pengasih, Maha Penyayang.</string>
+    <string name="quran_prev_surah">Surah Sebelumnya</string>
+    <string name="quran_next_surah">Surah Berikutnya</string>
+    <string name="quran_bookmark_note_title">Catatan Ayat</string>
+    <string name="quran_bookmark_note_hint">Tambahkan catatan pribadi untuk ayat ini (opsional)…</string>
+    <string name="quran_save">Simpan</string>
+    <string name="quran_cancel">Batal</string>
+    <string name="quran_delete">Hapus</string>
+    <string name="quran_settings_title">Pengaturan Pembaca</string>
+    <string name="quran_settings_arabic_size">Ukuran Teks Arab</string>
+    <string name="quran_settings_translation_size">Ukuran Terjemahan</string>
+    <string name="quran_settings_arabic_font">Jenis Font Arab</string>
+    <string name="quran_settings_verse_spacing">Jarak Antar Ayat</string>
+    <string name="quran_settings_show_translation">Tampilkan Terjemahan</string>
+    <string name="quran_settings_show_transliteration">Tampilkan Transliterasi</string>
+    <string name="quran_settings_translation_only">Mode Terjemahan Saja</string>
+    <string name="quran_settings_reader_theme">Tema Halaman Baca</string>
+    <string name="quran_settings_reciter">Pilihan Qari Murottal</string>
+    <string name="quran_audio_playing">Memutar Murottal</string>
+    <string name="quran_audio_paused">Murottal Dijeda</string>
+    <string name="quran_audio_buffering">Menyiapkan Audio…</string>
+    <string name="quran_audio_error">Audio gagal dimuat. Periksa koneksi internet.</string>
+    <string name="dashboard_quran_continue">Lanjutkan %1$s • Ayat %2$d</string>
+    <string name="dashboard_quran_ready">114 Surah, terjemahan Kemenag RI, audio murottal &amp; bookmark siap digunakan.</string>
+    <string name="badge_ready">Tersedia</string>
+
+    <!-- Fase 3: Hadis Module -->
+    <string name="hadis_library_title">Perpustakaan Hadis</string>
+    <string name="hadis_library_subtitle">Koleksi kitab hadis tepercaya dari fawazahmed0/hadith-api</string>
+    <string name="hadis_tab_books">Kitab Hadis</string>
+    <string name="hadis_tab_search">Cari Hadis</string>
+    <string name="hadis_tab_bookmarks">Bookmark</string>
+    <string name="hadis_daily_title">Hadis Pilihan Hari Ini</string>
+    <string name="hadis_daily_loading">Memuat hadis pilihan hari ini…</string>
+    <string name="hadis_daily_error">Gagal memuat hadis harian. Periksa koneksi internet Anda.</string>
+    <string name="hadis_last_read_label">Terakhir Dibaca</string>
+    <string name="hadis_continue_reading">Lanjutkan Membaca</string>
+    <string name="hadis_search_hint">Cari di cache lokal (kata, perawi, nomor, atau nama kitab)…</string>
+    <string name="hadis_search_scope_notice">Pencarian teks mencakup seluruh kitab &amp; hadis yang sudah dibuka/di-cache di perangkat.</string>
+    <string name="hadis_search_empty_title">Hadis Tidak Ditemukan</string>
+    <string name="hadis_search_empty_desc">Coba kata kunci lain, atau buka kitab hadis terlebih dahulu agar hadisnya tersimpan di cache.</string>
+    <string name="hadis_bookmarks_empty_title">Belum Ada Hadis Tersimpan</string>
+    <string name="hadis_bookmarks_empty_desc">Ketuk ikon bookmark pada detail hadis untuk menyimpannya di sini.</string>
+    <string name="hadis_load_error">Gagal memuat data hadis. Periksa koneksi internet Anda lalu coba lagi.</string>
+    <string name="hadis_offline_cache_notice">Anda sedang offline — menampilkan data dari cache lokal perangkat.</string>
+    <string name="hadis_no_indonesian_notice">Terjemahan Bahasa Indonesia belum tersedia dari sumber API untuk kitab ini.</string>
+    <string name="hadis_no_grade_notice">Derajat hadis tidak tersedia pada data sumber ini.</string>
+    <string name="hadis_no_narrator_notice">Informasi perawi terpisah tidak tersedia (tercantum di dalam teks hadis bila ada).</string>
+    <string name="hadis_section_select">Pilih Bab / Kitab</string>
+    <string name="hadis_jump_number_hint">Nomor hadis…</string>
+    <string name="hadis_jump_button">Buka</string>
+    <string name="hadis_share_copied">Teks hadis disalin ke clipboard</string>
+    <string name="hadis_source_label">Sumber: fawazahmed0/hadith-api (jsDelivr CDN)</string>
+    <string name="dashboard_hadis_ready_desc">Baca koleksi Bukhari, Muslim, Abu Dawud, Tirmidzi, Nasa\'i, dan Ibnu Majah.</string>
+
+    <!-- Fase 4: Ibadah, Tasbih Digital, Dzikir & Doa -->
+    <string name="ibadah_tasbih_live_desc">Penghitung dzikir presisi dengan target kustom, haptik, suara opsional, dan riwayat sesi.</string>
+    <string name="ibadah_dzikir_pagi_title">Dzikir Pagi</string>
+    <string name="ibadah_dzikir_pagi_desc">Rangkaian dzikir pagi bersumber hadis sahih &amp; Hisnul Muslim dengan penghitung ulang.</string>
+    <string name="ibadah_dzikir_petang_title">Dzikir Petang</string>
+    <string name="ibadah_dzikir_petang_desc">Rangkaian dzikir petang dengan pelacak progres dan lanjutkan sesi tersimpan.</string>
+    <string name="ibadah_dzikir_salat_title">Dzikir Setelah Salat</string>
+    <string name="ibadah_dzikir_salat_desc">Urutan dzikir ba\'da salat fardhu sesuai sunnah lengkap dengan hitungan 33x.</string>
+    <string name="ibadah_doa_harian_title">Doa Harian</string>
+    <string name="ibadah_doa_harian_desc">17 kategori doa sehari-hari lengkap dengan Arab, transliterasi, terjemahan &amp; sumber.</string>
+    <string name="ibadah_doa_pilihan_title">Doa Pilihan</string>
+    <string name="ibadah_doa_pilihan_desc">Kumpulan doa-doa utama dari Al-Qur\'an dan Hadis untuk ketenangan hati.</string>
+    <string name="ibadah_stats_title">Riwayat &amp; Statistik Ibadah</string>
+    <string name="ibadah_stats_desc">Rekap dzikir harian, sesi tasbih, status dzikir pagi/petang, dan grafik 7 hari terakhir.</string>
+
+    <string name="tasbih_title">Tasbih Digital</string>
+    <string name="tasbih_tap_hint">Ketuk untuk menghitung</string>
+    <string name="tasbih_target_reached">Target tercapai, Alhamdulillah!</string>
+    <string name="tasbih_reset_confirm_title">Reset Hitungan?</string>
+    <string name="tasbih_reset_confirm_desc">Hitungan saat ini akan dikembalikan ke 0 tanpa menghapus riwayat sesi yang sudah tersimpan.</string>
+    <string name="tasbih_save_session">Simpan Sesi</string>
+    <string name="tasbih_choose_dzikir">Pilih Dzikir</string>
+    <string name="tasbih_settings">Pengaturan</string>
+
+    <string name="dzikir_reset_confirm_title">Reset Progres Dzikir?</string>
+    <string name="dzikir_reset_confirm_desc">Seluruh hitungan pada sesi ini akan dikembalikan ke awal.</string>
+
+    <string name="doa_library_title">Perpustakaan Doa</string>
+    <string name="doa_search_hint">Cari judul, kategori, atau kata kunci doa…</string>
+    <string name="doa_share_copied">Teks doa disalin ke clipboard</string>
+    <string name="stats_empty_title">Belum Ada Aktivitas Ibadah</string>
+    <string name="stats_empty_desc">Mulai berdzikir di Tasbih Digital atau selesaikan Dzikir Pagi/Petang untuk melihat progres nyata Anda di sini.</string>
+    <string name="dashboard_ibadah_ready_desc">Tasbih digital, dzikir pagi/petang/setelah salat, 17 kategori doa harian &amp; statistik siap digunakan.</string>
+
+    <!-- Fase 5: Jadwal Salat & Kompas Kiblat -->
+    <string name="prayer_screen_title">Jadwal Salat</string>
+    <string name="prayer_screen_subtitle">Waktu salat 5 waktu, kalender Hijriah &amp; pengingat</string>
+    <string name="prayer_location_needed_title">Lokasi Belum Diatur</string>
+    <string name="prayer_location_needed_desc">Izinkan akses lokasi atau pilih kota secara manual untuk menghitung jadwal salat yang akurat sesuai wilayah Anda.</string>
+    <string name="prayer_allow_location">Gunakan Lokasi Saat Ini</string>
+    <string name="prayer_manual_location">Pilih Lokasi Manual</string>
+    <string name="prayer_refresh_location">Perbarui Lokasi</string>
+    <string name="prayer_permission_denied_desc">Izin lokasi belum diberikan. Aplikasi tidak akan menampilkan lokasi palsu — Anda dapat mengizinkan lokasi atau memilih kota secara manual.</string>
+    <string name="prayer_next_label">Salat Berikutnya</string>
+    <string name="prayer_method_disclaimer">Hasil jadwal salat dapat sedikit berbeda bergantung pada metode hisab, mazhab Asar, dan koreksi menit lokal.</string>
+    <string name="prayer_hijri_disclaimer">Tanggal Hijriah dapat berbeda 1–2 hari bergantung pada metode perhitungan dan penetapan otoritas lokal.</string>
+    <string name="prayer_offline_stale_notice">Mode offline — menampilkan jadwal tersimpan dari tanggal %1$s (%2$s), bukan jadwal terbaru hari ini.</string>
+    <string name="prayer_offline_cached_notice">Mode offline — menampilkan jadwal cache untuk %1$s (%2$s).</string>
+    <string name="prayer_notification_honest_note">Pengingat dijadwalkan melalui AlarmManager Android. Ketepatan waktu dapat bergantung pada penghematan baterai perangkat jika izin alarm presisi tidak diaktifkan.</string>
+
+    <string name="qibla_screen_title">Kompas Kiblat</string>
+    <string name="qibla_screen_subtitle">Arah Ka\'bah berbasis koordinat geodesik &amp; sensor perangkat</string>
+    <string name="qibla_activate_compass">Aktifkan Kompas</string>
+    <string name="qibla_deactivate_compass">Nonaktifkan Kompas</string>
+    <string name="qibla_sensor_unavailable_title">Sensor Kompas Tidak Tersedia</string>
+    <string name="qibla_sensor_unavailable_desc">Perangkat ini tidak memiliki sensor magnetometer/rotasi yang aktif. Sudut kiblat hasil perhitungan tetap ditampilkan sebagai panduan arah manual.</string>
+    <string name="qibla_calibration_title">Panduan Kalibrasi Kompas</string>
+    <string name="qibla_calibration_desc">Gerakkan ponsel membentuk angka delapan (∞) beberapa kali jauh dari benda logam atau magnet untuk meningkatkan akurasi pembacaan.</string>
+    <string name="qibla_low_accuracy_warning">Akurasi sensor masih rendah atau belum terkalibrasi. Lakukan gerakan angka delapan sebelum memastikan arah menghadap kiblat.</string>
+
+    <!-- Fase 10: Quran Experience Pro -->
+    <string name="quran_settings_focus_mode">Mode Fokus Baca</string>
+    <string name="quran_settings_fullscreen_mode">Mode Layar Penuh</string>
+    <string name="quran_settings_show_tajweed">Tajwid Berwarna (Sumber Terverifikasi)</string>
+    <string name="quran_tajweed_legend_button">Lihat Legenda &amp; Aturan Tajwid</string>
+    <string name="quran_settings_auto_advance_audio">Lanjut Ayat Otomatis saat Audio Selesai</string>
+    <string name="quran_settings_tafsir_source">Sumber Tafsir Utama</string>
+    <string name="quran_tafsir_button">Tafsir</string>
+    <string name="quran_memorization_title">Mode Hafalan Al-Qur\'an</string>
+    <string name="quran_khatam_title">Rencana Khatam Al-Qur\'an</string>
+
+    <!-- Fase 11: Smart Prayer, Kalender Islam & Widget -->
+    <string name="calendar_screen_title">Kalender Islam &amp; Puasa</string>
+    <string name="calendar_screen_subtitle">Kalender Hijriah–Masehi, Hari Penting Islam &amp; Puasa Sunah</string>
+    <string name="prayer_imsak_label">Imsak</string>
+    <string name="prayer_sunrise_label">Terbit</string>
+    <string name="prayer_ramadan_mode">Mode Ramadan</string>
+    <string name="prayer_iftar_countdown">Hitung Mundur Berbuka (Magrib)</string>
+    <string name="prayer_imsak_countdown">Hitung Mundur Imsak</string>
+    <string name="prayer_open_calendar">Kalender Islam &amp; Puasa</string>
+    <string name="widget_description">Jadwal salat hari ini dan waktu salat berikutnya</string>
+</resources>

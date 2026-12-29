@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <!-- Scalloped Mihrab Arch centered inside 66dp safe zone (x=122..390, y=88..414) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M 122 334 L 122 224 C 122 192 146 168 176 166 C 186 130 230 118 256 88 C 282 118 326 130 336 166 C 366 168 390 192 390 224 L 390 334"
+        android:strokeColor="#FFF7F5F0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="16" />
+
+    <!-- Crescent Moon -->
+    <path
+        android:fillColor="#FFF7F5F0"
+        android:pathData="M 268 148 C 228 148 198 178 198 214 C 198 250 228 276 266 274 C 242 264 228 240 228 212 C 228 184 244 160 268 148 Z" />
+
+    <!-- Four-Pointed Star -->
+    <path
+        android:fillColor="#FFD6B978"
+        android:pathData="M 282 168 L 288 186 L 306 192 L 288 198 L 282 216 L 276 198 L 258 192 L 276 186 Z" />
+
+    <!-- Open Quran Pages -->
+    <path
+        android:fillColor="#FFF7F5F0"
+        android:pathData="M 253 302 C 226 284 182 280 152 286 L 134 344 C 170 338 218 344 253 364 Z" />
+    <path
+        android:fillColor="#FFEFEAD8"
+        android:pathData="M 259 302 C 286 284 330 280 360 286 L 378 344 C 342 338 294 344 259 364 Z" />
+
+    <!-- Crossed Rehal Stand -->
+    <path
+        android:fillColor="#FFD6B978"
+        android:pathData="M 142 300 L 122 352 L 256 382 L 390 352 L 370 300 L 364 344 L 256 368 L 148 344 Z" />
+    <path
+        android:fillColor="#FFD6B978"
+        android:pathData="M 228 372 L 154 414 L 182 414 L 256 380 L 330 414 L 358 414 L 284 372 Z" />
+</vector>
