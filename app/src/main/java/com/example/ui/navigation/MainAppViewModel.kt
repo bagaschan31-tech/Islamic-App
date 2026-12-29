@@ -43,7 +43,7 @@ class MainAppViewModel(application: Application) : AndroidViewModel(application)
         .stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(5_000),
-            initialValue = ThemeMode.SYSTEM
+            initialValue = ThemeMode.LIGHT
         )
 
     val themeConfig: StateFlow<ThemeStudioConfig> = preferencesRepository.themeConfigFlow
