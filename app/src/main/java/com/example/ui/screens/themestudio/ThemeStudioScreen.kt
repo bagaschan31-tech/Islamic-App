@@ -126,6 +126,7 @@ fun ThemeStudioScreen(
     }
 
     var colorTarget by remember { mutableStateOf(CustomColorTarget.ACCENT) }
+    var showAdvancedColors by remember { mutableStateOf(false) }
     var accentHexInput by remember(activeConfig) {
         mutableStateOf(
             activeConfig.customPrimaryHex ?: HexColorUtils.toHexString(
@@ -228,7 +229,7 @@ fun ThemeStudioScreen(
                             color = MaterialTheme.colorScheme.onBackground
                         )
                         Text(
-                            text = "Atur preset warna Liquid Glass, mode, & palet kustom",
+                            text = "Pilih tampilan yang nyaman dalam beberapa ketukan",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -423,218 +424,248 @@ fun ThemeStudioScreen(
                     }
 
                     // 4. CUSTOM COLOR PICKER + HEX INPUT + CONTRAST GUARD
-                    item(key = "custom_color_picker") {
-                        GlassCard(modifier = Modifier.fillMaxWidth()) {
-                            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                                Row(
-                                    verticalAlignment = Alignment.CenterVertically,
-                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                                ) {
-                                    Icon(
-                                        imageVector = Icons.Outlined.ColorLens,
-                                        contentDescription = null,
-                                        tint = MaterialTheme.colorScheme.primary
-                                    )
-                                    Column {
-                                        Text(
-                                            text = "Custom Color Picker & HEX",
-                                            style = MaterialTheme.typography.titleMedium
-                                        )
-                                        Text(
-                                            text = "Pilih warna aksen dan background sesuai selera Anda",
-                                            style = MaterialTheme.typography.bodySmall,
-                                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                                        )
-                                    }
-                                }
-
-                                GlassTabRow {
-                                    CustomColorTarget.entries.forEach { target ->
-                                        GlassTab(
-                                            label = target.label,
-                                            selected = colorTarget == target,
-                                            onClick = { colorTarget = target },
-                                            modifier = Modifier
-                                                .weight(1f)
-                                                .testTag("theme_studio_target_${target.name.lowercase()}")
-                                        )
-                                    }
-                                }
-
-                                // Quick Swatches Row
-                                LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                                    items(quickSwatches) { swatchHex ->
-                                        val swatchColor = HexColorUtils.parseHexColorOrNull(swatchHex) ?: Color.Gray
-                                        val isChosen = activeHexInput.equals(swatchHex, ignoreCase = true)
-                                        Box(
-                                            modifier = Modifier
-                                                .size(48.dp)
-                                                .clip(CircleShape)
-                                                .background(swatchColor)
-                                                .border(
-                                                    width = if (isChosen) 2.5.dp else 1.dp,
-                                                    color = if (isChosen) {
-                                                        MaterialTheme.colorScheme.primary
-                                                    } else {
-                                                        MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)
-                                                    },
-                                                    shape = CircleShape
-                                                )
-                                                .clickable {
-                                                    if (colorTarget == CustomColorTarget.ACCENT) {
-                                                        accentHexInput = swatchHex
-                                                        updateDraftWithHex(swatchHex, backgroundHexInput)
-                                                    } else {
-                                                        backgroundHexInput = swatchHex
-                                                        updateDraftWithHex(accentHexInput, swatchHex)
-                                                    }
-                                                }
-                                                .testTag("theme_swatch_$swatchHex"),
-                                            contentAlignment = Alignment.Center
-                                        ) {
-                                            if (isChosen) {
-                                                Icon(
-                                                    imageVector = Icons.Filled.Check,
-                                                    contentDescription = "Dipilih",
-                                                    tint = HexColorUtils.bestOnColor(swatchColor),
-                                                    modifier = Modifier.size(18.dp)
-                                                )
-                                            }
-                                        }
-                                    }
-                                }
-
-                                // Visual Spectrum Hue Bar + Sliders
-                                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    item(key = "custom_color_picker_entry") {
+                        GlassCard(
+                            onClick = { showAdvancedColors = !showAdvancedColors },
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Column(modifier = Modifier.weight(1f)) {
                                     Text(
-                                        text = "Spektrum Warna (Hue)",
-                                        style = MaterialTheme.typography.labelMedium,
+                                        text = "Kustomisasi warna (opsional)",
+                                        style = MaterialTheme.typography.titleMedium
+                                    )
+                                    Text(
+                                        text = "Ubah warna aksen dan latar jika ingin tampilan sendiri",
+                                        style = MaterialTheme.typography.bodySmall,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )
-                                    Canvas(
+                                }
+                                LiquidGlassPill(text = if (showAdvancedColors) "Tutup" else "Atur")
+                            }
+                        }
+                    }
+
+                    if (showAdvancedColors) {
+                        item(key = "custom_color_picker") {
+                            GlassCard(modifier = Modifier.fillMaxWidth()) {
+                                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                                    Row(
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.Outlined.ColorLens,
+                                            contentDescription = null,
+                                            tint = MaterialTheme.colorScheme.primary
+                                        )
+                                        Column {
+                                            Text(
+                                                text = "Custom Color Picker & HEX",
+                                                style = MaterialTheme.typography.titleMedium
+                                            )
+                                            Text(
+                                                text = "Pilih warna aksen dan background sesuai selera Anda",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                                            )
+                                        }
+                                    }
+    
+                                    GlassTabRow {
+                                        CustomColorTarget.entries.forEach { target ->
+                                            GlassTab(
+                                                label = target.label,
+                                                selected = colorTarget == target,
+                                                onClick = { colorTarget = target },
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .testTag("theme_studio_target_${target.name.lowercase()}")
+                                            )
+                                        }
+                                    }
+    
+                                    // Quick Swatches Row
+                                    LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                                        items(quickSwatches) { swatchHex ->
+                                            val swatchColor = HexColorUtils.parseHexColorOrNull(swatchHex) ?: Color.Gray
+                                            val isChosen = activeHexInput.equals(swatchHex, ignoreCase = true)
+                                            Box(
+                                                modifier = Modifier
+                                                    .size(48.dp)
+                                                    .clip(CircleShape)
+                                                    .background(swatchColor)
+                                                    .border(
+                                                        width = if (isChosen) 2.5.dp else 1.dp,
+                                                        color = if (isChosen) {
+                                                            MaterialTheme.colorScheme.primary
+                                                        } else {
+                                                            MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)
+                                                        },
+                                                        shape = CircleShape
+                                                    )
+                                                    .clickable {
+                                                        if (colorTarget == CustomColorTarget.ACCENT) {
+                                                            accentHexInput = swatchHex
+                                                            updateDraftWithHex(swatchHex, backgroundHexInput)
+                                                        } else {
+                                                            backgroundHexInput = swatchHex
+                                                            updateDraftWithHex(accentHexInput, swatchHex)
+                                                        }
+                                                    }
+                                                    .testTag("theme_swatch_$swatchHex"),
+                                                contentAlignment = Alignment.Center
+                                            ) {
+                                                if (isChosen) {
+                                                    Icon(
+                                                        imageVector = Icons.Filled.Check,
+                                                        contentDescription = "Dipilih",
+                                                        tint = HexColorUtils.bestOnColor(swatchColor),
+                                                        modifier = Modifier.size(18.dp)
+                                                    )
+                                                }
+                                            }
+                                        }
+                                    }
+    
+                                    // Visual Spectrum Hue Bar + Sliders
+                                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                        Text(
+                                            text = "Spektrum Warna (Hue)",
+                                            style = MaterialTheme.typography.labelMedium,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        )
+                                        Canvas(
+                                            modifier = Modifier
+                                                .fillMaxWidth()
+                                                .height(16.dp)
+                                                .clip(RoundedCornerShape(8.dp))
+                                        ) {
+                                            val spectrum = listOf(
+                                                Color.Red, Color.Yellow, Color.Green,
+                                                Color.Cyan, Color.Blue, Color.Magenta, Color.Red
+                                            )
+                                            drawRoundRect(
+                                                brush = Brush.horizontalGradient(spectrum),
+                                                cornerRadius = CornerRadius(12f, 12f)
+                                            )
+                                        }
+                                        Slider(
+                                            value = hue,
+                                            onValueChange = { applyHsvSelection(it, saturation, brightness) },
+                                            valueRange = 0f..360f,
+                                            colors = SliderDefaults.colors(
+                                                thumbColor = activeParsedColor,
+                                                activeTrackColor = activeParsedColor
+                                            ),
+                                            modifier = Modifier.testTag("theme_studio_hue_slider")
+                                        )
+    
+                                        Row(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                                        ) {
+                                            Column(modifier = Modifier.weight(1f)) {
+                                                Text(
+                                                    text = "Saturasi (${(saturation * 100).toInt()}%)",
+                                                    style = MaterialTheme.typography.labelSmall,
+                                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                                )
+                                                Slider(
+                                                    value = saturation,
+                                                    onValueChange = { applyHsvSelection(hue, it, brightness) },
+                                                    valueRange = 0.05f..1f
+                                                )
+                                            }
+                                            Column(modifier = Modifier.weight(1f)) {
+                                                Text(
+                                                    text = "Kecerahan (${(brightness * 100).toInt()}%)",
+                                                    style = MaterialTheme.typography.labelSmall,
+                                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                                )
+                                                Slider(
+                                                    value = brightness,
+                                                    onValueChange = { applyHsvSelection(hue, saturation, it) },
+                                                    valueRange = 0.12f..1f
+                                                )
+                                            }
+                                        }
+                                    }
+    
+                                    // HEX Input with strict validation
+                                    GlassInput(
+                                        value = activeHexInput,
+                                        onValueChange = { typed ->
+                                            val normalized = HexColorUtils.normalizeInput(typed)
+                                            if (colorTarget == CustomColorTarget.ACCENT) {
+                                                accentHexInput = normalized
+                                                if (HexColorUtils.isValidHex(normalized)) {
+                                                    updateDraftWithHex(normalized, backgroundHexInput)
+                                                }
+                                            } else {
+                                                backgroundHexInput = normalized
+                                                if (HexColorUtils.isValidHex(normalized)) {
+                                                    updateDraftWithHex(accentHexInput, normalized)
+                                                }
+                                            }
+                                        },
+                                        label = "Kode HEX (${colorTarget.label})",
+                                        placeholder = "#365E52",
+                                        isError = !isCurrentHexValid,
+                                        supportingText = if (isCurrentHexValid) {
+                                            "Format HEX valid (#RRGGBB)"
+                                        } else {
+                                            "Format HEX tidak valid. Masukkan 6 karakter hex, contoh #365E52"
+                                        },
+                                        leadingIcon = {
+                                            Box(
+                                                modifier = Modifier
+                                                    .size(22.dp)
+                                                    .clip(CircleShape)
+                                                    .background(activeParsedColor)
+                                                    .border(1.dp, MaterialTheme.colorScheme.outline, CircleShape)
+                                            )
+                                        },
+                                        modifier = Modifier.testTag("theme_studio_hex_input")
+                                    )
+    
+                                    // Automatic Contrast & Readability Status
+                                    val textContrast = HexColorUtils.contrastRatio(draftTokens.textPrimary, draftTokens.surface)
+                                    val primaryContrast = HexColorUtils.contrastRatio(draftTokens.onPrimary, draftTokens.primary)
+                                    Row(
                                         modifier = Modifier
                                             .fillMaxWidth()
-                                            .height(16.dp)
-                                            .clip(RoundedCornerShape(8.dp))
+                                            .clip(RoundedCornerShape(14.dp))
+                                            .background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.45f))
+                                            .padding(12.dp),
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        horizontalArrangement = Arrangement.spacedBy(10.dp)
                                     ) {
-                                        val spectrum = listOf(
-                                            Color.Red, Color.Yellow, Color.Green,
-                                            Color.Cyan, Color.Blue, Color.Magenta, Color.Red
+                                        Icon(
+                                            imageVector = Icons.Outlined.CheckCircle,
+                                            contentDescription = null,
+                                            tint = MaterialTheme.colorScheme.primary
                                         )
-                                        drawRoundRect(
-                                            brush = Brush.horizontalGradient(spectrum),
-                                            cornerRadius = CornerRadius(12f, 12f)
+                                        Text(
+                                            text = String.format(
+                                                Locale.US,
+                                                "Perlindungan keterbacaan aktif • Kontras teks %.1f:1, tombol %.1f:1",
+                                                textContrast,
+                                                primaryContrast
+                                            ),
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onSurface
                                         )
                                     }
-                                    Slider(
-                                        value = hue,
-                                        onValueChange = { applyHsvSelection(it, saturation, brightness) },
-                                        valueRange = 0f..360f,
-                                        colors = SliderDefaults.colors(
-                                            thumbColor = activeParsedColor,
-                                            activeTrackColor = activeParsedColor
-                                        ),
-                                        modifier = Modifier.testTag("theme_studio_hue_slider")
-                                    )
-
-                                    Row(
-                                        modifier = Modifier.fillMaxWidth(),
-                                        horizontalArrangement = Arrangement.spacedBy(12.dp)
-                                    ) {
-                                        Column(modifier = Modifier.weight(1f)) {
-                                            Text(
-                                                text = "Saturasi (${(saturation * 100).toInt()}%)",
-                                                style = MaterialTheme.typography.labelSmall,
-                                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                                            )
-                                            Slider(
-                                                value = saturation,
-                                                onValueChange = { applyHsvSelection(hue, it, brightness) },
-                                                valueRange = 0.05f..1f
-                                            )
-                                        }
-                                        Column(modifier = Modifier.weight(1f)) {
-                                            Text(
-                                                text = "Kecerahan (${(brightness * 100).toInt()}%)",
-                                                style = MaterialTheme.typography.labelSmall,
-                                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                                            )
-                                            Slider(
-                                                value = brightness,
-                                                onValueChange = { applyHsvSelection(hue, saturation, it) },
-                                                valueRange = 0.12f..1f
-                                            )
-                                        }
-                                    }
-                                }
-
-                                // HEX Input with strict validation
-                                GlassInput(
-                                    value = activeHexInput,
-                                    onValueChange = { typed ->
-                                        val normalized = HexColorUtils.normalizeInput(typed)
-                                        if (colorTarget == CustomColorTarget.ACCENT) {
-                                            accentHexInput = normalized
-                                            if (HexColorUtils.isValidHex(normalized)) {
-                                                updateDraftWithHex(normalized, backgroundHexInput)
-                                            }
-                                        } else {
-                                            backgroundHexInput = normalized
-                                            if (HexColorUtils.isValidHex(normalized)) {
-                                                updateDraftWithHex(accentHexInput, normalized)
-                                            }
-                                        }
-                                    },
-                                    label = "Kode HEX (${colorTarget.label})",
-                                    placeholder = "#365E52",
-                                    isError = !isCurrentHexValid,
-                                    supportingText = if (isCurrentHexValid) {
-                                        "Format HEX valid (#RRGGBB)"
-                                    } else {
-                                        "Format HEX tidak valid. Masukkan 6 karakter hex, contoh #365E52"
-                                    },
-                                    leadingIcon = {
-                                        Box(
-                                            modifier = Modifier
-                                                .size(22.dp)
-                                                .clip(CircleShape)
-                                                .background(activeParsedColor)
-                                                .border(1.dp, MaterialTheme.colorScheme.outline, CircleShape)
-                                        )
-                                    },
-                                    modifier = Modifier.testTag("theme_studio_hex_input")
-                                )
-
-                                // Automatic Contrast & Readability Status
-                                val textContrast = HexColorUtils.contrastRatio(draftTokens.textPrimary, draftTokens.surface)
-                                val primaryContrast = HexColorUtils.contrastRatio(draftTokens.onPrimary, draftTokens.primary)
-                                Row(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .clip(RoundedCornerShape(14.dp))
-                                        .background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.45f))
-                                        .padding(12.dp),
-                                    verticalAlignment = Alignment.CenterVertically,
-                                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                                ) {
-                                    Icon(
-                                        imageVector = Icons.Outlined.CheckCircle,
-                                        contentDescription = null,
-                                        tint = MaterialTheme.colorScheme.primary
-                                    )
-                                    Text(
-                                        text = String.format(
-                                            Locale.US,
-                                            "Perlindungan keterbacaan aktif • Kontras teks %.1f:1, tombol %.1f:1",
-                                            textContrast,
-                                            primaryContrast
-                                        ),
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onSurface
-                                    )
                                 }
                             }
                         }
+    
+    
                     }
 
                     // 5. REDUCE MOTION ACCESSIBILITY OPTION
